@@ -259,6 +259,31 @@ a {
     margin-top: 22px;
 }
 
+.password-container {
+    position: relative;
+    display: flex;
+    align-items: center;
+}
+
+.password-container input {
+    width: 100%;
+    padding-right: 65px;
+}
+
+.password-container button {
+    position: absolute;
+    right: 12px;
+    background: none;
+    border: none;
+    color: #666;
+    cursor: pointer;
+    font-size: 13px;
+}
+
+.password-container button:hover {
+    color: #333;
+}
+
 @media (max-width: 900px) {
     .auth-left {
         width: 40%;
