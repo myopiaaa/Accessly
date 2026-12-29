@@ -1,28 +1,68 @@
-
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>My Profile | Accessly</title>
+    <link rel="stylesheet" href="style.css">
     <link rel="stylesheet" href="profile.css">
 </head>
 
 <body>
 
-    <div class="sidebar">
-        <h2>Accessly</h2>
 
-        <nav>
-            <a href="dashboard.html">Dashboard</a>
-            <a href="browse.html">Browse Equipment</a>
-            <a href="requests.html">My Requests</a>
-            <a href="history.html">Borrowing History</a>
-            <a href="profile.html" class="active">My Profile</a>
+    <aside class="sidebar">
+        <div class="brand">
+            <div class="brand-icon">A</div>
+            <h2>Accessly</h2>
+        </div>
+
+        <div class="sidebar-label">MENU</div>
+
+        <nav class="navigation">
+            <a href="student.html" class="nav-link">
+                <span class="nav-icon">D</span>
+                Dashboard
+            </a>
+
+            <a href="browse.html" class="nav-link">
+                <span class="nav-icon">B</span>
+                Browse Equipment
+            </a>
+
+            <a href="requests.html" class="nav-link">
+                <span class="nav-icon">R</span>
+                My Requests
+            </a>
+
+            <a href="history.html" class="nav-link">
+                <span class="nav-icon">H</span>
+                Borrowing History
+            </a>
+
+            <a href="profile.html" class="nav-link active">
+                <span class="nav-icon">P</span>
+                My Profile
+            </a>
         </nav>
 
-        <a href="signin.html" class="logout">Log Out</a>
-    </div>
+        <div class="sidebar-bottom">
+            <div class="student-info">
+                <div class="avatar" id="sidebarAvatar">?</div>
+                <div>
+                    <h4 id="sidebarName">Loading...</h4>
+                    <p>Accessly Student</p>
+                </div>
+            </div>
+
+            <a href="/logout" class="logout">
+                <span class="nav-icon">↪</span>
+                Logout
+            </a>
+        </div>
+    </aside>
+
 
     <main class="main-content">
 
@@ -44,7 +84,13 @@
 
             <form id="profileForm">
 
-                <h3>Personal Information</h3>
+                <div class="form-heading">
+                    <h3>Personal Information</h3>
+
+                    <button type="button" id="editButton" class="edit-button" title="Edit Profile">
+                        ✎
+                    </button>
+                </div>
 
                 <div class="form-grid">
 
@@ -55,7 +101,7 @@
 
                     <div class="form-group">
                         <label>Full Name</label>
-                        <input type="text" id="full_name" required>
+                        <input type="text" id="full_name" readonly>
                     </div>
 
                     <div class="form-group">
@@ -65,17 +111,17 @@
 
                     <div class="form-group">
                         <label>Course</label>
-                        <input type="text" id="course" required>
+                        <input type="text" id="course" readonly required>
                     </div>
 
                     <div class="form-group">
                         <label>Year and Section</label>
-                        <input type="text" id="section" required>
+                        <input type="text" id="section" readonly required>
                     </div>
 
                 </div>
 
-                <div class="button-container">
+                <div class="button-container" id="saveContainer" style="display: none;">
                     <button type="submit" id="saveButton">
                         Save Changes
                     </button>
@@ -92,4 +138,5 @@
     <script src="profile.js"></script>
 
 </body>
+
 </html>
