@@ -1,6 +1,6 @@
-
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -14,7 +14,7 @@
 
         <aside class="sidebar">
             <div class="brand">
-                <div class="brand-icon">E</div>
+                <div class="brand-icon">A</div>
                 <h2>Accessly</h2>
             </div>
 
@@ -49,14 +49,14 @@
 
             <div class="sidebar-bottom">
                 <div class="student-info">
-                    <div class="avatar">AS</div>
+                    <div class="avatar" id="sidebarAvatar">?</div>
                     <div>
-                        <h4>Alex Santos</h4>
+                        <h4 id="sidebarName">Loading...</h4>
                         <p>Student Account</p>
                     </div>
                 </div>
 
-                <a href="#" class="logout">
+                <a href="/logout" class="logout">
                     <span class="nav-icon">↪</span>
                     Logout
                 </a>
@@ -74,9 +74,9 @@
                     <button class="notification">!</button>
 
                     <div class="topbar-profile">
-                        <div class="avatar small">AS</div>
+                        <div class="avatar small" id="topbarAvatar">?</div>
                         <div>
-                            <h4>Alex Santos</h4>
+                            <h4 id="topbarName">Loading...</h4>
                             <p>Student</p>
                         </div>
                     </div>
@@ -88,8 +88,8 @@
 
                 <div class="welcome-section">
                     <div>
-                        <p class="date">Monday, November 23, 2026</p>
-                        <h1>Good afternoon, Alex!</h1>
+                        <p class="date" id="dashboardDate"></p>
+                        <h1 id="welcomeMessage">Welcome!</h1>
                         <p class="welcome-description">
                             Here's an overview of your equipment borrowing activity.
                         </p>
@@ -107,7 +107,7 @@
                             <div class="stat-icon orange">P</div>
                             <span class="stat-label">Pending Requests</span>
                         </div>
-                        <h2>2</h2>
+                        <h2 id="pendingCount">0</h2>
                         <p>Awaiting approval</p>
                     </div>
 
@@ -116,7 +116,7 @@
                             <div class="stat-icon green">A</div>
                             <span class="stat-label">Approved Requests</span>
                         </div>
-                        <h2>1</h2>
+                        <h2 id="approvedCount">0</h2>
                         <p>Ready for pickup</p>
                     </div>
 
@@ -125,7 +125,7 @@
                             <div class="stat-icon blue">B</div>
                             <span class="stat-label">Borrowed Items</span>
                         </div>
-                        <h2>3</h2>
+                        <h2 id="borrowedCount">0</h2>
                         <p>Currently in your possession</p>
                     </div>
 
@@ -134,14 +134,14 @@
                             <div class="stat-icon red">!</div>
                             <span class="stat-label">Overdue Items</span>
                         </div>
-                        <h2>0</h2>
+                        <h2 id="overdueCount">0</h2>
                         <p>Items past their due date</p>
                     </div>
 
                 </div>
-            
+
                 <div class="dashboard-grid">
-           
+
                     <section class="content-card activity-card">
                         <div class="card-header">
                             <div>
@@ -241,4 +241,7 @@
     </div>
 
 </body>
+
 </html>
+
+<script src="dashboard.js"></script>
